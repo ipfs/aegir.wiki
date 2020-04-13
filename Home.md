@@ -1,3 +1,3 @@
 Welcome to the aegir wiki!
 
-* https://github.com/ipfs/aegir/wiki/Travis-Setup
+* [Travis Setup](https://github.com/ipfs/aegir/wiki/Travis-Setup)
