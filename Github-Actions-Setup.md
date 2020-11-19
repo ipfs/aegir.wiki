@@ -2,7 +2,13 @@ Create a new file called `main.yml` inside `.github/workflows` with the followin
 
 ```yml
 name: ci
-on: [push]
+on:
+  push:
+    branches:
+      - master
+  pull_request:
+    branches:
+      - master
 
 jobs:
   check:
